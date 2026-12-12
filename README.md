@@ -74,7 +74,7 @@ Everything profiled for Atla is published on APIs.io rather than in this reposit
 
 ### APIs (1)
 
-- [Atla SDK API](https://apis.io/apis/atla/atla-sdk-api/) — The SDK API from Atla — 3 operation(s) for sdk.
+- [Atla SDK API](https://apis.io/apis/atla/atla-sdk-api/) — The SDK API from Atla, for sdk.
 
 ### Published properties
 
@@ -85,6 +85,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [atla-mcp-server](https://apis.io/servers/atla/atla-mcp-server/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Atla Agentic Access](https://apis.io/agentic-access/atla/atla-agentic-access/)
 
 #### Collections (1)
 
@@ -98,38 +104,45 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Atla Insights Overlay](https://apis.io/overlays/atla/atla-insights-overlay/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Atla API Rules](https://apis.io/rules/atla/atla-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Atla Authentication](https://apis.io/security/atla/atla-authentication/)
 - [Atla Domain Security](https://apis.io/security/atla/atla-domain-security/)
+- [Atla Trust Center](https://apis.io/security/atla/atla-trust-center/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.atla-ai.com/)
-- [Documentation](https://docs.atla-ai.com/)
+- [Website](https://docs.atla-ai.com)
 - [Getting started](https://docs.atla-ai.com/quickstart)
 - [API reference](https://docs.atla-ai.com/api-reference/overview)
 - [Support](https://docs.atla-ai.com/troubleshooting-faq)
+- [Compliance](https://docs.atla-ai.com/security/trust)
 - [GitHub](https://github.com/atla-ai)
 
 ## API Evangelist rating
 
-**Kin Score 33.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 49.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 2.6 |
+| Contract quality | 55.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 63.7 |
 | Access clarity | 0.0 |
 
-**Agent readiness 23.8** — agent-aware
+**Agent readiness 25.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -152,8 +165,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/atla/](https://apis.io/providers/atla/).
 
