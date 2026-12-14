@@ -123,6 +123,7 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://docs.atla-ai.com)
+- [Documentation](https://docs.atla-ai.com/overview)
 - [Getting started](https://docs.atla-ai.com/quickstart)
 - [API reference](https://docs.atla-ai.com/api-reference/overview)
 - [Support](https://docs.atla-ai.com/troubleshooting-faq)
